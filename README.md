@@ -82,8 +82,8 @@ Provide users with current weather conditions and short-term forecasts for citie
 | Phase                   | Date         | Milestone                                                       | Status |
 | ----------------------- | ------------ | --------------------------------------------------------------- | ------ |
 | Proposal                | Nov 18, 2026 | Phase 1 proposal submitted (features, screens, API, wireframes) | Done   |
-| Setup                   | _TODO_       | Project created, dependencies installed, API key configured     |        |
-| Core build              | _TODO_       | Search, API calls (Axios), and Current Weather screen           |        |
-| Forecast and navigation | _TODO_       | 5-day forecast with FlatList, React Navigation between screens  |        |
-| Polish and testing      | _TODO_       | Weather icons, error handling, layout cleanup                   |        |
+| Setup                   | Nov 18, 2026 | Project created, dependencies installed, API key configured     | Done   |
+| Core build              | Dec 7, 2026  | Search, API calls (Axios), and Current Weather screen           | Done   |
+| Forecast and navigation | Dec 8, 2026  | 5-day forecast with FlatList, React Navigation between screens  | Done   |
+| Polish and testing      | Dec 11, 2026 | Weather icons, error handling, layout cleanup                   |Ongoing |
 | Final submission        | _TODO_       | Final code and README on GitHub                                 |        |
